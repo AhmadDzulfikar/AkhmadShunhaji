@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { Oswald } from "next/font/google";
 import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
 
 const oswald = Oswald({
   subsets: ["latin"],
@@ -21,6 +22,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className={`${oswald.variable} bg-[#262727] text-[#E7E2D9]`}>
         <Navbar />
         {children}
+        <Footer />
       </body>
     </html>
   );
